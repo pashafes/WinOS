@@ -1,0 +1,221 @@
+{
+  "format": 1,
+  "original_name": "WinOS-1.0-x86_64.iso",
+  "original_size": 1095077888,
+  "part_size": 20971520,
+  "sha256": "8714018db4c4d4cdb63877b5b0b7b8ef794b5bebee7b5769d1202790c1c2e2e0",
+  "parts": [
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0001",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0002",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0003",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0004",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0005",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0006",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0007",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0008",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0009",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0010",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0011",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0012",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0013",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0014",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0015",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0016",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0017",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0018",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0019",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0020",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0021",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0022",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0023",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0024",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0025",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0026",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0027",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0028",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0029",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0030",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0031",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0032",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0033",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0034",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0035",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0036",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0037",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0038",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0039",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0040",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0041",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0042",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0043",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0044",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0045",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0046",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0047",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0048",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0049",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0050",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0051",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0052",
+      "size": 20971520
+    },
+    {
+      "name": "WinOS-1.0-x86_64.iso.part0053",
+      "size": 4558848
+    }
+  ]
+}
